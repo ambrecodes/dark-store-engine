@@ -1,0 +1,24 @@
+scout_trends_task:
+  description: >
+    Analyze current digital web data to isolate a singular, high-converting product trend topic 
+    suitable for a print-on-demand apparel item (e.g., T-shirts, hoodies, mugs). Focused year is 2026.
+  expected_output: >
+    A single phrase or keyword representing a trending niche (e.g., "cyberpunk capybara eating ramen").
+  agent: trend_scout
+
+generate_product_assets_task:
+  description: >
+    Take the trend keyword discovered by the trend_scout and build out the complete commercial asset profile. 
+    
+    CRITICAL MANDATE: You MUST take the detailed 'Art Generation Prompt' you create and explicitly execute 
+    the 'Generate Product Image' tool with it. 
+
+    You must generate:
+    1. A catchy, high-converting retail product title.
+    2. An SEO-optimized, engaging product description.
+    3. The exact Art Prompt text used.
+    4. The exact Live Image URL string returned by your image generation tool.
+  expected_output: >
+    A markdown-formatted specification sheet containing the Title, Description, the Art Prompt text, 
+    and the final generated Image URL markdown link.
+  agent: creative_director

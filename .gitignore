@@ -1,0 +1,10 @@
+# Ignore the hidden Python virtual environment sandbox
+.venv/
+__pycache__/
+*.pyc
+
+# CRITICAL: Ignore your secret credentials file
+.env
+
+# Ignore locally generated product catalog files
+product_catalog_entry.md
